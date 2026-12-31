@@ -27,6 +27,9 @@ A class is a blueprint or template used to create objects. It defines the proper
 
 Learn more: [Class and Object for Data Structure](https://www.geeksforgeeks.org/dsa/class-and-object-for-data-structure/)
 
+<details>
+<summary><b>Java Code</b></summary>
+
 ```java
 class Student {
     String name = "Book";
@@ -35,6 +38,8 @@ class Student {
 Student s = new Student();
 System.out.println(s.name);
 ```
+
+</details>
 
 ### Object
 
@@ -48,6 +53,9 @@ An object is an instance of a class. It represents a real-world entity and can a
 ![Object](../images/introduction/object.png)
 
 Learn more: [Class and Object for Data Structure](https://www.geeksforgeeks.org/dsa/class-and-object-for-data-structure/)
+
+<details>
+<summary><b>Java Code</b></summary>
 
 ```java
 class Animal {
@@ -71,6 +79,8 @@ public class Main {
 }
 ```
 
+</details>
+
 ### Encapsulation
 
 Encapsulation is the process of binding data and methods together into a single unit and restricting direct access to data using access modifiers.
@@ -79,6 +89,9 @@ Encapsulation is the process of binding data and methods together into a single 
 - Accesses data through getter and setter methods.
 
 ![Encapsulation](../images/introduction/encapsulation.png)
+
+<details>
+<summary><b>Java Code</b></summary>
 
 ```java
 class Employee {
@@ -94,6 +107,8 @@ class Employee {
 }
 ```
 
+</details>
+
 ### Abstraction
 
 Abstraction hides implementation details and shows only the essential features of an object.
@@ -105,11 +120,16 @@ Abstraction hides implementation details and shows only the essential features o
 
 ![Abstraction](../images/introduction/abstraction.png)
 
+<details>
+<summary><b>Java Code</b></summary>
+
 ```java
 abstract class Shape {
     abstract void draw();
 }
 ```
+
+</details>
 
 ### Inheritance
 
@@ -130,6 +150,9 @@ Inheritance allows one class to acquire the properties and methods of another cl
 **Example:** Different animals represent polymorphism, where the same method `speak()` produces different outputs like `Bark`, `Meow`, and `Moo` depending on the object.
 
 ![Polymorphism](../images/introduction/polymorphism.png)
+
+<details>
+<summary><b>Java Code</b></summary>
 
 ```java
 class Animal {
@@ -162,6 +185,8 @@ public class Main {
     }
 }
 ```
+
+</details>
 
 ---
 
